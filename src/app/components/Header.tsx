@@ -42,8 +42,12 @@ export const Header = () => {
           </Typography>
         </Box>
 
+        <Typography variant="body1" sx={{ color: 'text.secondary', maxWidth: 480, fontSize: '1.1rem', lineHeight: 1.6, mb: 4 }}>
+          {content.header.subLogoText}. New programs, new partnerships, and the next chapter of CCIO training, NCSSP scholars, and community fundraising.
+        </Typography>
+
         {/* Table of Contents / Highlights */}
-        <Box sx={{ p: 3, bgcolor: 'background.default', borderRadius: '16px', mb: 4 }}>
+        <Box sx={{ p: 3, bgcolor: 'background.default', borderRadius: '16px' }}>
             <Typography variant="caption" sx={{ fontWeight: 700, color: 'text.secondary', textTransform: 'uppercase', letterSpacing: 1, mb: 1, display: 'block' }}>
                 In this issue
             </Typography>
@@ -56,10 +60,6 @@ export const Header = () => {
                 <Chip label="CFR" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
             </Stack>
         </Box>
-
-        <Typography variant="body1" sx={{ color: 'text.secondary', maxWidth: 480, fontSize: '1.1rem', lineHeight: 1.6 }}>
-          {content.header.subLogoText}. New programs, new partnerships, and the next chapter of CCIO training, NCSSP scholars, and community fundraising.
-        </Typography>
       </Box>
     </header>
   );

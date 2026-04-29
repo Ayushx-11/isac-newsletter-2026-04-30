@@ -88,7 +88,7 @@ export const content = {
     eyebrow: "PROGRAMME REPORT",
     title: "NCSSP Cohort 7",
     subtitle: "National Cyber Security Scholar Programme",
-    intro: "Multidisciplinary Leadership cohort.",
+    intro: "A multidisciplinary leadership cohort designed to nurture cybersecurity professionals equipped to address complex national and organizational cyber challenges.",
     funnel: [
       { stat: "1,122", label: "Applications" },
       { stat: "800", label: "Qualified" },
@@ -97,11 +97,12 @@ export const content = {
       { stat: "34", label: "Graduated" }
     ],
     timeline: [
+      "Started Aug 23, 2025 with the first onsite at Hyderabad",
       "18 weeks of online engagement",
-      "Industry Visits to CERT-IN, GRAMAX",
-      "Industry Visit to Delhi hosted by CERT-IN",
-      "Industry Visit to Bangalore and Convocation",
-      "Capstone Submission"
+      "Industry visits to CERT-IN and GRAMAX",
+      "Industry visit to Delhi hosted by CERT-IN",
+      "Industry visit to Bangalore and convocation",
+      "Capstone submission"
     ],
     domains: [
       "Academicians",
@@ -112,18 +113,18 @@ export const content = {
       "IOT Security",
       "OT Security",
       "Defense",
-      "Cert-In"
+      "CERT-In"
     ],
     onsites: [
       {
         city: "Hyderabad",
         title: "GMR Aero Academy",
-        desc: "Immersive learning at Brave Hearts."
+        desc: "Hands-on training at the Centre of Excellence, GMR Aero Academy, followed by a 3-day off-grid immersive learning at Brave Hearts focused on leadership, resilience, ethical decision-making, and operating under uncertainty."
       },
       {
         city: "Delhi",
-        title: "Cert-In, AOCC & Guest Lectures",
-        desc: "Full-day visit to the Cert-In office with senior officials, plus the Air Operations Control Centre (AOCC) and Gramax ICDC. It was followed by Guest Lectures from the National Cyber Security bodies — NCSC, NCIIPC and CSAI — and a vibrant alumni interaction. The attending alumni were from all cohorts and across the country."
+        title: "CERT-In, AOCC & Guest Lectures",
+        desc: "Full-day visit to the CERT-In office with senior officials, plus the Air Operations Control Centre (AOCC) and Gramax ICDC. It was followed by Guest Lectures from the National Cyber Security bodies — NCSC, NCIIPC and CSAI — and a vibrant alumni interaction. The attending alumni were from all cohorts and across the country."
       },
       {
         city: "Bengaluru",
@@ -136,12 +137,20 @@ export const content = {
   q1Update: {
     eyebrow: "Q1 2026 PROGRESS",
     title: "CCIOs Trained This Year",
-    total: "92",
+    total: "150",
     months: [
       { month: "Special Drive: Surana College", count: 78, footnote: "78 Students trained as CCIOs" },
       { month: "February", count: 14, footnote: "" }
     ],
-    restructureNote: "Comprehensive Annual Restructuring of the CCIO Programme syllabus undertaken — no CCIO batch in March 2026. Sessions enhanced from 6 to 8, live training extended to 22 hours, workshop-based training and special tool kits added. CPEW training has been separated from CCIO and is now offered as a stand-alone certification. CopConnect ID and CCIO Certification are independent."
+    restructureNote: [
+      "Comprehensive Annual Restructuring of the CCIO Programme syllabus undertaken — hence no CCIO batch in March 2026.",
+      "Number of sessions enhanced from 6 to 8.",
+      "Duration of live training: 22 hours.",
+      "Special workshop-based training added.",
+      "Special tool kits being provided.",
+      "CPEW training separated from CCIO and offered as a stand-alone certification.",
+      "CopConnect ID and CCIO Certification are independent."
+    ]
   },
   ccioProgram: {
     eyebrow: "PROGRAM SPOTLIGHT",

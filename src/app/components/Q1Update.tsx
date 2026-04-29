@@ -2,7 +2,6 @@ import { content } from "@/app/data";
 import { Box, Typography, Grid, Paper, Stack } from "@mui/material";
 import { googleBlue, googleRed, googleGreen } from "@/app/theme";
 import TrendingUpIcon from '@mui/icons-material/TrendingUp';
-import InfoIcon from '@mui/icons-material/InfoOutlined';
 
 export const Q1Update = () => {
   const c = content.q1Update;
@@ -59,12 +58,28 @@ export const Q1Update = () => {
         })}
       </Grid>
 
-      <Stack direction="row" alignItems="flex-start" spacing={1} sx={{ mt: 3, p: 2, bgcolor: '#FFF8E1', borderRadius: '12px', border: '1px solid #FFE082' }}>
-        <InfoIcon sx={{ color: '#F57F17', fontSize: 18, mt: 0.2 }} />
-        <Typography variant="caption" sx={{ color: '#5F4100', lineHeight: 1.5, fontWeight: 500 }}>
-          {c.restructureNote}
-        </Typography>
-      </Stack>
+      <Box sx={{ mt: 3, p: { xs: 2.5, sm: 3 }, bgcolor: '#FFF8E1', borderRadius: '14px', border: '1px solid #FFE082' }}>
+        <Box component="ul" sx={{ m: 0, pl: 3, color: '#5F4100', listStyleType: 'disc', '& li::marker': { color: '#F57F17', fontSize: '1.1em' } }}>
+          {c.restructureNote.map((point, i) => (
+            <Typography
+              key={i}
+              component="li"
+              variant="body2"
+              sx={{
+                display: 'list-item',
+                lineHeight: 1.65,
+                fontWeight: 500,
+                fontSize: '0.95rem',
+                pl: 0.5,
+                mb: 1.25,
+                '&:last-child': { mb: 0 },
+              }}
+            >
+              {point}
+            </Typography>
+          ))}
+        </Box>
+      </Box>
     </Box>
   );
 };
