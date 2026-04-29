@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:isac-newsletter.vercel.app)",
+      "Bash(gh repo *)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.github.com)",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "Bash(curl -sL https://isac-newsletter.vercel.app/ -o /tmp/isac-index.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -sL https://isac-newsletter.vercel.app/assets/index-CSdl97t4.js -o /tmp/isac-bundle.js)",
+      "Bash(curl -sL https://isac-newsletter.vercel.app/assets/index-BzP2ts3I.css -o /tmp/isac.css)",
+      "Bash(curl -sI https://github.com/piyush9801/isac-newsletter)",
+      "Bash(npm install *)",
+      "PowerShell(Get-Command npm -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "PowerShell($ProgressPreference='SilentlyContinue'; where.exe winget 2>$null; where.exe node 2>$null; where.exe npm 2>$null; Write-Output \"---arch---\"; $env:PROCESSOR_ARCHITECTURE)",
+      "PowerShell($ProgressPreference='SilentlyContinue'; $tools=\"C:\\\\Users\\\\princ\\\\Downloads\\\\Newsletter\\\\.tools\"; New-Item -ItemType Directory -Force -Path $tools | Out-Null; $zip=\"$tools\\\\node.zip\"; $url=\"https://nodejs.org/dist/v20.18.1/node-v20.18.1-win-x64.zip\"; Write-Output \"Downloading Node.js LTS...\"; Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing; \\(Get-Item $zip\\).Length / 1MB; Write-Output \"Extracting...\"; Expand-Archive -Path $zip -DestinationPath $tools -Force; Get-ChildItem \"$tools\\\\node-v20.18.1-win-x64\\\\node.exe\" | Select-Object FullName)",
+      "Read(//c/Users/princ/Downloads/isac-newsletter-2026-04-30/**)",
+      "Read(//c/Users/princ/Downloads//**)",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue; Get-Command npm -ErrorAction SilentlyContinue; Test-Path \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\"; Test-Path \"C:\\\\Program Files \\(x86\\)\\\\nodejs\\\\npm.cmd\"; Test-Path \"$env:APPDATA\\\\npm\\\\npm.cmd\"; Test-Path \"$env:LOCALAPPDATA\\\\Programs\\\\nodejs\\\\npm.cmd\")",
+      "PowerShell(Get-Command bun, deno, pnpm, yarn -ErrorAction SilentlyContinue)",
+      "PowerShell(winget --version 2>&1)",
+      "mcp__0a3d6901-d35d-47d4-b11a-af21d8ed548a__deploy_to_vercel"
+    ]
+  }
+}

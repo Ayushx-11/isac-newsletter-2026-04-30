@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vite-dev",
+      "runtimeExecutable": "C:\\Users\\princ\\Downloads\\Newsletter\\.claude\\start-dev.bat",
+      "runtimeArgs": [],
+      "port": 5173
+    }
+  ]
+}
