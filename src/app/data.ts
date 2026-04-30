@@ -1,8 +1,8 @@
 export const content = {
   header: {
     title: "ISAC Newsletter",
-    subtitle: "2025 Impact Report & Q1 2026 Update",
-    date: "Q1 2026 Edition",
+    subtitle: "2025 Impact Report & Q4 2025-26 Update",
+    date: "Q4 2025-26 Edition",
     logoText: "ISAC",
     subLogoText: "Information Sharing and Analysis Center"
   },
@@ -138,7 +138,7 @@ export const content = {
     closer: "A strong example of experiential, high-impact cybersecurity education."
   },
   q1Update: {
-    eyebrow: "Q1 2026 PROGRESS",
+    eyebrow: "Q4 2025-26 PROGRESS",
     title: "CCIOs Trained This Year",
     total: "150",
     months: [

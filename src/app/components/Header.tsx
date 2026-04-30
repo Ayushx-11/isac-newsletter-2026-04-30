@@ -34,8 +34,8 @@ export const Header = () => {
 
         {/* Hero Title */}
         <Box sx={{ mb: 6 }}>
-          <Typography variant="h1" component="div" sx={{ fontWeight: 400, color: 'text.primary', lineHeight: 1.1, fontSize: { xs: '3rem', sm: '3.5rem' } }}>
-            Q1 2026
+          <Typography variant="h1" component="div" sx={{ fontWeight: 400, color: 'text.primary', lineHeight: 1.1, fontSize: { xs: '2.25rem', sm: '2.75rem' } }}>
+            Q4 of 2025-26
           </Typography>
           <Typography variant="h1" component="div" sx={{ fontWeight: 700, color: googleBlue, lineHeight: 1.1, fontSize: { xs: '3rem', sm: '3.5rem' } }}>
             Update
@@ -53,7 +53,7 @@ export const Header = () => {
                 In this issue
             </Typography>
             <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap sx={{ mt: 1 }}>
-                <Chip label="Q1 2026 Update" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
+                <Chip label="Q4 2025-26 Update" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
                 <Chip label="NCSSP Cohort 7" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
                 <Chip label="New CCIO Program" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
                 <Chip label="New MOUs" onClick={() => {}} sx={{ bgcolor: 'white', borderRadius: '12px' }} size="small" />
