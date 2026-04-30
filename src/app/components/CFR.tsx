@@ -20,11 +20,8 @@ export const CFR = () => {
           {c.eyebrow}
         </Typography>
       </Stack>
-      <Typography variant="h3" sx={{ fontWeight: 400, mb: 0.5 }}>
-        <Box component="span" sx={{ fontWeight: 700, color: googleRed }}>{c.short}</Box> — Community Fundraising
-      </Typography>
-      <Typography variant="body2" sx={{ color: 'text.secondary', mb: 4, fontStyle: 'italic' }}>
-        {c.title}
+      <Typography variant="h3" sx={{ fontWeight: 400, mb: 4 }}>
+        <Box component="span" sx={{ fontWeight: 700, color: googleRed }}>{c.short}</Box> — {c.title}
       </Typography>
 
       <Box sx={{ height: 160, bgcolor: '#E8EAED', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '20px', mb: 4 }}>

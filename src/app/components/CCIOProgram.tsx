@@ -87,7 +87,9 @@ export const CCIOProgram = () => {
               <Stack spacing={0.5} sx={{ mt: 1.5 }}>
                 {o.items.map((item, j) => (
                   <Stack key={j} direction="row" spacing={1} alignItems="flex-start">
-                    <Box sx={{ width: 4, height: 4, borderRadius: '50%', bgcolor: color, mt: 0.85, flexShrink: 0 }} />
+                    <Box sx={{ display: 'flex', alignItems: 'center', height: '1.5em', fontSize: '0.875rem', flexShrink: 0 }}>
+                      <Box sx={{ width: 5, height: 5, borderRadius: '50%', bgcolor: color }} />
+                    </Box>
                     <Typography variant="body2" sx={{ color: 'text.secondary', lineHeight: 1.5 }}>
                       {item}
                     </Typography>

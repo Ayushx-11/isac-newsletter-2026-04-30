@@ -43,7 +43,8 @@ export const Header = () => {
         </Box>
 
         <Typography variant="body1" sx={{ color: 'text.secondary', maxWidth: 480, fontSize: '1.1rem', lineHeight: 1.6, mb: 4 }}>
-          {content.header.subLogoText}. New programs, new partnerships, and the next chapter of CCIO training, NCSSP scholars, and community fundraising.
+          {content.header.subLogoText}.<br />
+          New programs, new partnerships, and the next chapter of CCIO training, NCSSP scholars, and community fundraising.
         </Typography>
 
         {/* Table of Contents / Highlights */}

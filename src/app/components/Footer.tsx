@@ -1,5 +1,5 @@
 import { Box, Typography, Grid, Stack, IconButton, Divider, Card, CardContent } from "@mui/material";
-import { LinkedIn, Twitter, Facebook, Instagram, Email, Phone, Language } from "@mui/icons-material";
+import { LinkedIn, Twitter, Facebook, Instagram, Phone, WhatsApp, Language } from "@mui/icons-material";
 import { googleBlue, googleRed, googleYellow, googleGreen } from "@/app/theme";
 import isacLogo from 'figma:asset/b54b36cf0165ba3536c28b99939d97565e6af45f.png';
 
@@ -62,57 +62,59 @@ export const Footer = () => {
 
       {/* Footer Bottom */}
       <Box sx={{ px: 4, py: 6, bgcolor: '#202124', color: '#F8F9FA' }}>
-        <Grid container spacing={4} sx={{ mb: 4 }}>
-          <Grid size={{ xs: 12, md: 6 }}>
-            <Stack spacing={2}>
-              <Stack direction="row" alignItems="center" spacing={2}>
-                <Box
-                  component="img"
-                  src={isacLogo}
-                  alt="ISAC Logo"
-                  sx={{
-                    width: 40,
-                    height: 40,
-                    bgcolor: 'white',
-                    borderRadius: '12px',
-                    p: 0.5
-                  }}
-                />
-                <Typography variant="h6" sx={{ fontWeight: 700 }}>Information Sharing and Analysis Center</Typography>
-              </Stack>
-            </Stack>
-          </Grid>
+        <Stack direction="row" spacing={3} alignItems="flex-start" justifyContent="space-between" sx={{ mb: 4 }}>
+          <Stack direction="row" alignItems="flex-start" spacing={2} sx={{ flex: 1, minWidth: 0 }}>
+            <Box
+              component="img"
+              src={isacLogo}
+              alt="ISAC Logo"
+              sx={{
+                width: 40,
+                height: 40,
+                bgcolor: 'white',
+                borderRadius: '12px',
+                p: 0.5,
+                flexShrink: 0
+              }}
+            />
+            <Typography variant="h6" sx={{ fontWeight: 700, lineHeight: 1.3 }}>
+              Information Sharing and Analysis Center
+            </Typography>
+          </Stack>
 
-          <Grid size={{ xs: 12, md: 6 }}>
-            <Stack spacing={3} alignItems={{ xs: 'flex-start', md: 'flex-end' }}>
-              <Stack spacing={2} alignItems={{ xs: 'flex-start', md: 'flex-end' }}>
-                <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'grey.400' }}>
-                  <Phone sx={{ fontSize: 18 }} />
-                  <Typography variant="body2">National Helpline</Typography>
-                </Stack>
-                <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'grey.400' }}>
-                  <Email sx={{ fontSize: 18 }} />
-                  <Typography variant="body2">support@isacfoundation.org</Typography>
-                </Stack>
-              </Stack>
-
-              <Stack direction="row" spacing={1}>
-                <IconButton sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '12px' }}>
-                  <LinkedIn />
-                </IconButton>
-                <IconButton sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '12px' }}>
-                  <Twitter />
-                </IconButton>
-                <IconButton sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '12px' }}>
-                  <Facebook />
-                </IconButton>
-                <IconButton sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '12px' }}>
-                  <Instagram />
-                </IconButton>
-              </Stack>
+          <Stack spacing={1.25} alignItems="flex-end" sx={{ flexShrink: 0 }}>
+            <Typography variant="body2" sx={{ color: 'grey.400' }}>
+              <Box component="span" sx={{ color: 'white', fontWeight: 700, mr: 0.75 }}>Visit</Box>
+              www.isacfoundation.org
+            </Typography>
+            <Typography variant="body2" sx={{ color: 'grey.400' }}>
+              <Box component="span" sx={{ color: 'white', fontWeight: 700, mr: 0.75 }}>Email</Box>
+              support@isacfoundation.org
+            </Typography>
+            <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'grey.400' }}>
+              <Phone sx={{ fontSize: 18 }} />
+              <Typography variant="body2">+91 8882 560 560</Typography>
             </Stack>
-          </Grid>
-        </Grid>
+            <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'grey.400' }}>
+              <WhatsApp sx={{ fontSize: 18 }} />
+              <Typography variant="body2">+91 89514 99650</Typography>
+            </Stack>
+            <Stack direction="row" spacing={1} sx={{ mt: 1 }}>
+              <IconButton size="small" sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '10px' }}>
+                <LinkedIn fontSize="small" />
+              </IconButton>
+              <IconButton size="small" sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '10px' }}>
+                <Twitter fontSize="small" />
+              </IconButton>
+              <IconButton size="small" sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '10px' }}>
+                <Facebook fontSize="small" />
+              </IconButton>
+              <IconButton size="small" sx={{ color: 'white', bgcolor: 'rgba(255,255,255,0.05)', '&:hover': { bgcolor: googleBlue }, borderRadius: '10px' }}>
+                <Instagram fontSize="small" />
+              </IconButton>
+            </Stack>
+          </Stack>
+        </Stack>
 
         <Divider sx={{ borderColor: 'rgba(255,255,255,0.1)', mb: 3 }} />
 

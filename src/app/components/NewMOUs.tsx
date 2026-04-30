@@ -11,7 +11,7 @@ export const NewMOUs = () => {
     <Box sx={{ px: 4, py: 8, bgcolor: 'white' }}>
       <Stack direction="row" alignItems="center" spacing={1.5} sx={{ mb: 1 }}>
         <HandshakeIcon sx={{ color: googleGreen, fontSize: 24 }} />
-        <Typography variant="overline" sx={{ color: 'text.secondary', fontWeight: 700, letterSpacing: 2 }}>
+        <Typography variant="overline" sx={{ color: 'text.secondary', fontWeight: 700, letterSpacing: 2, textTransform: 'none' }}>
           {c.eyebrow}
         </Typography>
       </Stack>
@@ -22,10 +22,19 @@ export const NewMOUs = () => {
       <Stack spacing={2}>
         {c.items.map((m, i) => (
           <Paper key={i} elevation={0} sx={{ p: 3, borderRadius: '20px', border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#F8F9FA', display: 'flex', alignItems: 'center', gap: 2.5 }}>
-            <Box sx={{ width: 56, height: 56, bgcolor: '#E8EAED', borderRadius: '14px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-              <Typography variant="caption" sx={{ color: '#9AA0A6', fontSize: '0.55rem', textAlign: 'center' }}>
-                Logo<br />placeholder
-              </Typography>
+            <Box sx={{ width: 56, height: 56, bgcolor: 'white', borderRadius: '14px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, border: '1px solid rgba(0,0,0,0.06)', overflow: 'hidden' }}>
+              {m.logo ? (
+                <Box
+                  component="img"
+                  src={m.logo}
+                  alt={`${m.name} logo`}
+                  sx={{ maxWidth: '80%', maxHeight: '80%', objectFit: 'contain' }}
+                />
+              ) : (
+                <Typography variant="caption" sx={{ color: '#9AA0A6', fontSize: '0.55rem', textAlign: 'center' }}>
+                  Logo<br />placeholder
+                </Typography>
+              )}
             </Box>
             <Box sx={{ flex: 1 }}>
               <Typography variant="body1" sx={{ fontWeight: 700, lineHeight: 1.35, mb: 0.5 }}>

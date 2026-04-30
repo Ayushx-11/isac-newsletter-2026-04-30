@@ -204,8 +204,16 @@ export const content = {
     eyebrow: "NEW MOUs SIGNED",
     title: "Strategic Partnerships",
     items: [
-      { name: "Punjabi University, Patiala", date: "23 February 2026" },
-      { name: "Directorate of Air Veterans, IAF, MoD, Government of India", date: "24 March 2026" }
+      {
+        name: "Punjabi University, Patiala",
+        date: "23 February 2026",
+        logo: "https://upload.wikimedia.org/wikipedia/en/thumb/e/ed/Punjabi_University%2C_Patiala_Logo.png/250px-Punjabi_University%2C_Patiala_Logo.png"
+      },
+      {
+        name: "Directorate of Air Veterans, IAF, MoD, Government of India",
+        date: "24 March 2026",
+        logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Indian_Air_Force_Crest.png/250px-Indian_Air_Force_Crest.png"
+      }
     ]
   },
   impactAdvocacy: {
