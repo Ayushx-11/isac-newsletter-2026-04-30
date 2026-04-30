@@ -24,11 +24,12 @@ export const CFR = () => {
         <Box component="span" sx={{ fontWeight: 700, color: googleRed }}>{c.short}</Box> — {c.title}
       </Typography>
 
-      <Box sx={{ height: 160, bgcolor: '#E8EAED', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '20px', mb: 4 }}>
-        <Typography variant="caption" sx={{ color: '#9AA0A6' }}>
-          CFR community photo placeholder
-        </Typography>
-      </Box>
+      <Box
+        component="img"
+        src="/onsites/cfr-community.jpg"
+        alt="Corporate fundraising representatives"
+        sx={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', objectPosition: 'center 35%', display: 'block', borderRadius: '20px', mb: 4, border: '1px solid rgba(0,0,0,0.06)' }}
+      />
 
       <Typography variant="body1" sx={{ color: 'text.primary', lineHeight: 1.7, mb: 2.5 }}>
         {c.intro}

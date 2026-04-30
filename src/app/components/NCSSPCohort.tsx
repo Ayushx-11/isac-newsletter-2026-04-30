@@ -83,11 +83,20 @@ export const NCSSPCohort = () => {
           const color = onsiteColors[i % onsiteColors.length];
           return (
             <Paper key={i} elevation={0} sx={{ overflow: 'hidden', borderRadius: '24px', border: '1px solid rgba(0,0,0,0.06)', bgcolor: 'white' }}>
-              <Box sx={{ height: 140, bgcolor: '#E8EAED', display: 'flex', alignItems: 'center', justifyContent: 'center', borderBottom: '1px solid rgba(0,0,0,0.04)' }}>
-                <Typography variant="caption" sx={{ color: '#9AA0A6' }}>
-                  Onsite photo placeholder
-                </Typography>
-              </Box>
+              {onsite.image ? (
+                <Box
+                  component="img"
+                  src={onsite.image}
+                  alt={`${onsite.city} onsite`}
+                  sx={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', objectPosition: 'center 70%', display: 'block', borderBottom: '1px solid rgba(0,0,0,0.04)' }}
+                />
+              ) : (
+                <Box sx={{ height: 140, bgcolor: '#E8EAED', display: 'flex', alignItems: 'center', justifyContent: 'center', borderBottom: '1px solid rgba(0,0,0,0.04)' }}>
+                  <Typography variant="caption" sx={{ color: '#9AA0A6' }}>
+                    Onsite photo placeholder
+                  </Typography>
+                </Box>
+              )}
               <Box sx={{ p: 3 }}>
                 <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 1 }}>
                   <LocationOnIcon sx={{ color, fontSize: 18 }} />

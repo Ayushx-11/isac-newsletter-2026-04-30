@@ -119,17 +119,20 @@ export const content = {
       {
         city: "Hyderabad",
         title: "GMR Aero Academy",
-        desc: "Hands-on training at the Centre of Excellence, GMR Aero Academy, followed by a 3-day off-grid immersive learning at Brave Hearts focused on leadership, resilience, ethical decision-making, and operating under uncertainty."
+        desc: "Hands-on training at the Centre of Excellence, GMR Aero Academy, followed by a 3-day off-grid immersive learning at Brave Hearts focused on leadership, resilience, ethical decision-making, and operating under uncertainty.",
+        image: "/onsites/hyderabad.jpg"
       },
       {
         city: "Delhi",
         title: "CERT-In, AOCC & Guest Lectures",
-        desc: "Full-day visit to the CERT-In office with senior officials, plus the Air Operations Control Centre (AOCC) and Gramax ICDC. It was followed by Guest Lectures from the National Cyber Security bodies — NCSC, NCIIPC and CSAI — and a vibrant alumni interaction. The attending alumni were from all cohorts and across the country."
+        desc: "Full-day visit to the CERT-In office with senior officials, plus the Air Operations Control Centre (AOCC) and Gramax ICDC. It was followed by Guest Lectures from the National Cyber Security bodies — NCSC, NCIIPC and CSAI — and a vibrant alumni interaction. The attending alumni were from all cohorts and across the country.",
+        image: "/onsites/delhi.jpg"
       },
       {
         city: "Bengaluru",
         title: "Kshemavana, DRDO & IAF SDI",
-        desc: "The third onsite was at Kshemavana, Bengaluru, with visits to the Aeronautical Development Establishment (DRDO) and the Software Development Institute of the Indian Air Force."
+        desc: "The third onsite was at Kshemavana, Bengaluru, with visits to the Aeronautical Development Establishment (DRDO) and the Software Development Institute of the Indian Air Force.",
+        image: "/onsites/bengaluru.jpg"
       }
     ],
     closer: "A strong example of experiential, high-impact cybersecurity education."

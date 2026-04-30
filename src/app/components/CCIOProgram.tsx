@@ -31,11 +31,12 @@ export const CCIOProgram = () => {
         </Typography>
       </Paper>
 
-      <Box sx={{ height: 160, bgcolor: '#E8EAED', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '20px', mb: 4 }}>
-        <Typography variant="caption" sx={{ color: '#9AA0A6' }}>
-          CCIO training photo placeholder
-        </Typography>
-      </Box>
+      <Box
+        component="img"
+        src="/onsites/ccio-impact-advocacy.jpg"
+        alt="CCIO Impact Advocacy"
+        sx={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', objectPosition: 'center 70%', display: 'block', borderRadius: '20px', mb: 4 }}
+      />
 
       {/* Curriculum */}
       <Paper elevation={0} sx={{ p: 3, bgcolor: 'white', borderRadius: '24px', border: '1px solid rgba(0,0,0,0.06)', mb: 4 }}>
