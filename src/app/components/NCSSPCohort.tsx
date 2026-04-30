@@ -51,19 +51,18 @@ export const NCSSPCohort = () => {
 
       {/* Timeline + Domains */}
       <Paper elevation={0} sx={{ p: 3, bgcolor: 'white', borderRadius: '24px', border: '1px solid rgba(0,0,0,0.06)', mb: 4 }}>
-        <List dense disablePadding sx={{ mb: 2 }}>
+        <Stack spacing={0.75} sx={{ mb: 2 }}>
           {c.timeline.map((item, i) => (
-            <ListItem key={i} disableGutters sx={{ py: 0.25, alignItems: 'flex-start' }}>
-              <ListItemIcon sx={{ minWidth: 22, mt: 0.9 }}>
-                <FiberManualRecordIcon sx={{ fontSize: 8, color: googleBlue }} />
-              </ListItemIcon>
-              <ListItemText
-                primary={item}
-                primaryTypographyProps={{ variant: 'body2', sx: { color: 'text.primary', lineHeight: 1.6 } }}
-              />
-            </ListItem>
+            <Stack key={i} direction="row" spacing={1} alignItems="flex-start">
+              <Box sx={{ display: 'flex', alignItems: 'center', height: '1.6em', fontSize: '0.875rem', flexShrink: 0, width: 14 }}>
+                <Box sx={{ width: 6, height: 6, borderRadius: '50%', bgcolor: googleBlue }} />
+              </Box>
+              <Typography variant="body2" sx={{ color: 'text.primary', lineHeight: 1.6 }}>
+                {item}
+              </Typography>
+            </Stack>
           ))}
-        </List>
+        </Stack>
         <Divider sx={{ mb: 2.5 }} />
         <Typography variant="overline" sx={{ color: 'text.secondary', fontWeight: 700, letterSpacing: 1.5, mb: 1.5, display: 'block' }}>
           DOMAINS REPRESENTED
